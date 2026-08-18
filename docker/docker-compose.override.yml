@@ -1,0 +1,13 @@
+services:
+  dawarich_app:
+    # 公式定義に対する追加・上書きだけを書く
+    labels:
+      - traefik.enable=true
+    networks:
+      - default
+      - coolify
+
+networks:
+  dawarich:
+  coolify:
+    external: true
